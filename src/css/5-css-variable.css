@@ -1,0 +1,17 @@
+:root {
+  --color-primary: blue;
+}
+
+h1 {
+  color: var(--color-primary);
+  background-color: var(--container-primary);
+}
+
+.container {
+  --container-primary: red;
+}
+
+h2 {
+  color: var(--color-primary);
+  background-color: var(--container-primary);
+}
